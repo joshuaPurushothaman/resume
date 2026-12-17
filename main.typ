@@ -1,5 +1,4 @@
 #import "@preview/basic-resume:0.2.10": *
-
 #show: resume.with(
   author: "Joshua Purushothaman",
   phone: "(469) 500 - 6398",
@@ -9,15 +8,16 @@
   linkedin: "linkedin.com/in/joshua-purushothaman",
   personal-site: "joshuaPurushothaman.github.io",
   accent-color: "#26428b",
-  font: "New Computer Modern",
+  // font: "New Computer Modern",
+  // font: "Liberation Serif",
+  font: "Lato",
   // font: "Adwaita Sans",
-  font-size: 9pt, // 9 or 9.5 works nicely too
+  font-size: 8.5pt, // 9 or 9.5 works nicely too
   paper: "us-letter",
   author-position: center,
   personal-info-position:center,
   author-font-size: 16pt,
 )
-
 
 == Education
 
@@ -91,12 +91,13 @@
 }
 
 #extracurriculars-with-role(
-  activity: "Dallas Formula Racing",
+  activity: "Dallas Formula Racing (Formula Student Automotive Engineering)",
   dates: "Fall 2025 - Present",
   role: "Project Manager: On-board Car Software"
 )
 https://github.com/DallasFormulaRacing/onboard-car-software/
-- Designed and developed a live telemetry platform to stream sensor data from a CAN bus via Redis and Apache Kafka in Python, Rust, and C++
+- Designed and developed a live telemetry platform to stream sensor data from a CAN bus via Redis and Apache Kafka
+- Compared implementations in Python, Rust, and C++
 - Deployed to an Raspberry Pi Compute Module 5, while using Docker to containerize workflows
 
 #extracurriculars-with-role(
@@ -105,13 +106,14 @@ https://github.com/DallasFormulaRacing/onboard-car-software/
   role: "President"
 )
 https://github.com/CollinRoboticsClub
-- Won national-level STORM Competition against universities by leading a team of over 20 members to build a mobile robot and a robotic arm
+- Won national-level STORM Competition against universities by leading a team of over 20 members to build a mobile robot
 
 #extracurriculars-with-role(
   activity: "Collin Software Engineering Club",
   dates: "December 2023 - Present",
   role: "Vice President"
 )
+https://github.com/CCSWEC
 - Allocated 106 team members, 6 officers, and 2 faculty advisors across 5 projects
 - Led development efforts of a 2D Platformer game in C++ using the SFML graphics library
 - Taught Python Workshops to Collin College IT and CS students
@@ -125,6 +127,12 @@ https://github.com/CollinRoboticsClub
 - Developed a torque-sensing feedback system to detect failures in real-time and recover before collision
 - Evaluated different AI/ML-based approaches for real-world failure detection
 
+#project(
+  name: "Linux Homelab Setup",
+  dates: "2025-26", // not rly dated lol
+)
+- Created a Proxmox Linux server to run VMs and containers (both LXC and Docker).
+- Set up a Hadoop and HDFS container to improve latency and performance over the provided UTD machines
 
 #project(
   name: "Parallel Quicksort v. CUDA Parallel Sort",
@@ -168,5 +176,5 @@ https://github.com/CollinRoboticsClub
 
 == Skills
 - Languages: Rust, Python, C/C++, C\#, Java, CUDA, Shell Scripting (bash/zsh), Make, CMake, Typst, JavaScript/TypeScript, HTML, SQL
-- Software: Arch, Ubuntu, Windows Subsystem for Linux, SSH, GitHub, OOP, Functional Programming, Compilers, Docker
+- Software: Arch, Ubuntu, Windows Subsystem for Linux, SSH, GitHub, OOP, Functional Programming, Compilers, Docker, Kafka, Apache Spark, GraphX, Redis, Numpy, Matplotlib, OpenCV, SFML, Qt, ROS, MuJoCo
 - Robotics: High-speed 3D Printing (Klipper), CAD (Autodesk Inventor, FreeCAD, SolidCraft), Arduino, ESP32, Raspberry Pi, ROS, Control Theory
